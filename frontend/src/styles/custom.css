@@ -1,0 +1,43 @@
+/* layout */
+.app-shell { display:flex; min-height:100vh; background:#f3f1ef; }
+.left-rail { width:44px; background:#2e0033; border-right:6px solid #2e0033; }
+.main { flex:1; }
+
+/* topbar / breadcrumb */
+.topbar { background: #f7f4f3; border-bottom: 1px solid #e6e0df; padding:10px 0; }
+.breadcrumb-custom { color:#555; font-size:0.9rem; }
+
+/* card and headers similar to screenshot */
+.ui-card { max-width:980px; margin: 0 auto; }
+.header-pink { background: #f4b6ba; color:#3b1c1c; font-weight:600; padding:10px 16px; border-radius:4px; }
+.small-header { background:#f4b6ba; padding:8px 12px; margin-top:12px; }
+
+/* section body panels */
+.section-body { background:#eee; border:1px solid #dadada; padding:18px; margin-top:8px; border-radius:4px; }
+
+/* form spacing and look */
+.form-group .form-label { font-weight:500; }
+.form-control { box-shadow: none; border-radius:6px; }
+
+/* small chevron */
+.chev { font-size:0.9rem; color:#3b1c1c; }
+
+/* responsive adjustments */
+@media (max-width:767px){
+  .ui-card { margin: 1rem; }
+  .left-rail { display:none; }
+}
+.header-blue {
+  background-color: #007bff;
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+.card-body div {
+  padding: 4px 0;
+  font-size: 1rem;
+}
+.sub-btn{
+    width: 300px;
+    margin: auto;
+}
